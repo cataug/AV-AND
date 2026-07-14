@@ -1,0 +1,29 @@
+class_name,class_id,n_total,n_train,n_val,n_test,n_unknown
+Accordion,26,154,124,15,15,0
+Acoustic guitar,14,186,150,18,18,0
+"Baby cry, infant cry",19,83,67,8,8,0
+Banjo,17,183,147,18,18,0
+Bark,2,171,137,17,17,0
+Bus,20,69,57,6,6,0
+Cat,22,60,48,6,6,0
+Chainsaw,21,160,128,16,16,0
+Church bell,0,188,152,18,18,0
+Clock,16,160,128,16,16,0
+"Female speech, woman speaking",5,175,141,17,17,0
+"Fixed-wing aircraft, airplane",3,184,148,18,18,0
+Flute,8,172,138,17,17,0
+Frying (food),10,182,146,18,18,0
+Goat,18,100,80,10,10,0
+Helicopter,6,178,144,17,17,0
+Horse,23,64,52,6,6,0
+"Male speech, man speaking",1,176,142,17,17,0
+Mandolin,27,156,126,15,15,0
+Motorcycle,13,99,81,9,9,0
+"Race car, auto racing",4,188,152,18,18,0
+"Rodents, rats, mice",25,109,89,10,10,0
+Shofar,12,102,82,10,10,0
+Toilet flush,24,180,144,18,18,0
+Train horn,15,176,142,17,17,0
+Truck,11,138,112,13,13,0
+Ukulele,9,163,131,16,16,0
+"Violin, fiddle",7,187,151,18,18,0

@@ -1,0 +1,32 @@
+=== AV-AND dataset audit ===
+Project root: /home/tahiti/AV-AND
+Features:     /home/tahiti/AV-AND/data/features
+Output:       /home/tahiti/AV-AND/data/manifests
+
+OK  data/features/audio_feature.h5
+    key=avadataset
+    shape=(4143, 10, 128)
+    dtype=float64
+    sample[0] shape=(10, 128) finite=1.000000 mean=0.199088 std=0.502719
+    sample[4142] shape=(10, 128) finite=1.000000 mean=0.127818 std=0.266585
+OK  data/features/visual_feature.h5
+    key=avadataset
+    shape=(4143, 10, 7, 7, 512)
+    dtype=float64
+    sample[0] shape=(10, 7, 7, 512) finite=1.000000 mean=1.282030 std=4.533347
+    sample[4142] shape=(10, 7, 7, 512) finite=1.000000 mean=1.930893 std=8.861474
+
+=== RESULT ===
+Annotations: 4143; classes: 28
+Splits: {'train': 3339, 'val': 402, 'test': 402}; unknown: 0; overlaps: 0
+Visual: valid=True; shape=(4143, 10, 7, 7, 512)
+Audio: valid=True; shape=(4143, 10, 128)
+Labels: shape=(4143, 10, 29)
+Label intervals: 4143/4143 match
+
+Created:
+  /home/tahiti/AV-AND/data/manifests/file_inventory.csv
+  /home/tahiti/AV-AND/data/manifests/h5_inventory.csv
+  /home/tahiti/AV-AND/data/manifests/ave_manifest.csv
+  /home/tahiti/AV-AND/data/manifests/class_manifest.csv
+  /home/tahiti/AV-AND/data/manifests/audit_summary.txt

@@ -1,0 +1,7 @@
+path,suffix,size_bytes,size_mib,size_gib
+data/features/audio_feature.h5,.h5,42426464,40.461,0.039513
+data/features/audio_feature.h5xhkrmh14.part,.part,524288,0.5,0.000488
+data/features/visual_feature.h5,.h5,8315168864,7929.963,7.744104
+data/features/visual_feature.h5.aria2,.aria2,1190,0.001,1e-06
+data/features/visual_feature.h5.slow_partial,.slow_partial,7278633409,6941.446,6.778756
+data/manifests/audit_console.log,.log,0,0.0,0.0

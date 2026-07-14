@@ -1,0 +1,19 @@
+{
+  "audio_shape": [
+    4143,
+    10,
+    128
+  ],
+  "background_id": 28,
+  "labels_shape": [
+    4143,
+    10
+  ],
+  "n_clips": 4143,
+  "segments_per_clip": 10,
+  "visual_shape": [
+    4143,
+    10,
+    512
+  ]
+}

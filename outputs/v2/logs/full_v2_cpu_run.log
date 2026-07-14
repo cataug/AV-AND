@@ -1,0 +1,64 @@
+=== AV-AND V2 CPU PLAN ===
+root: /home/tahiti/AV-AND
+v1 core: /home/tahiti/AV-AND/scripts/03_avand_cpu_pipeline.py
+v2 outputs: /home/tahiti/AV-AND/outputs/v2
+CPU count: 32
+available RAM: 56.4 GiB
+1-minute load average: 2.30
+safe evaluation workers: 4
+BLAS threads per worker: 1
+new probe training tasks: 0
+tuning: 2 protocols x 3 variants x 4 coverages = 24
+evaluation: 2 protocols x 18 conditions x 3 methods = 108
+logical total: 132
+execution is foreground, CPU-only, and resumable
+v1 cache, probes, reports, and task files are never overwritten
+[v2 tune] 2 protocols x 3 variants x 4 coverage targets = 24 logical tuning configs
+[v2 tune] physical protocol tasks=2; workers=2
+[v2 tune] group: status=completed stop_rule=True seconds=0.597
+[v2 tune] official: status=completed stop_rule=True seconds=0.605
+[v2 tune] global stop rule: True
+[v2 evaluate] 2 protocols x 18 conditions x 3 methods = 108 logical evaluation runs
+[v2 evaluate] physical condition tasks=36; workers=4; BLAS threads/worker=1
+[v2 clean] 1/2 official/clean status=completed logical=3 seconds=0.134
+[v2 clean] 2/2 group/clean status=completed logical=3 seconds=0.137
+[v2 evaluate] 1/34 official/audio_remove status=completed logical=3 seconds=0.129
+[v2 evaluate] 2/34 official/visual_remove status=completed logical=3 seconds=0.147
+[v2 evaluate] 3/34 official/audio_swap_cross_s42 status=completed logical=3 seconds=0.19
+[v2 evaluate] 4/34 official/audio_swap_cross_s43 status=completed logical=3 seconds=0.19
+[v2 evaluate] 5/34 official/audio_swap_cross_s44 status=completed logical=3 seconds=0.106
+[v2 evaluate] 6/34 official/audio_swap_same_s42 status=completed logical=3 seconds=0.124
+[v2 evaluate] 7/34 official/audio_swap_same_s43 status=completed logical=3 seconds=0.122
+[v2 evaluate] 8/34 official/audio_swap_same_s44 status=completed logical=3 seconds=0.125
+[v2 evaluate] 9/34 official/visual_swap_cross_s42 status=completed logical=3 seconds=0.112
+[v2 evaluate] 10/34 official/visual_swap_cross_s43 status=completed logical=3 seconds=0.128
+[v2 evaluate] 11/34 official/visual_swap_cross_s44 status=completed logical=3 seconds=0.142
+[v2 evaluate] 12/34 official/visual_swap_same_s43 status=completed logical=3 seconds=0.127
+[v2 evaluate] 13/34 official/visual_swap_same_s42 status=completed logical=3 seconds=0.152
+[v2 evaluate] 14/34 official/visual_swap_same_s44 status=completed logical=3 seconds=0.129
+[v2 evaluate] 15/34 official/audio_shift_2 status=completed logical=3 seconds=0.1
+[v2 evaluate] 16/34 official/audio_shift_1 status=completed logical=3 seconds=0.115
+[v2 evaluate] 17/34 official/audio_shift_3 status=completed logical=3 seconds=0.115
+[v2 evaluate] 18/34 group/audio_remove status=completed logical=3 seconds=0.116
+[v2 evaluate] 19/34 group/visual_remove status=completed logical=3 seconds=0.102
+[v2 evaluate] 20/34 group/audio_swap_cross_s42 status=completed logical=3 seconds=0.122
+[v2 evaluate] 21/34 group/audio_swap_cross_s43 status=completed logical=3 seconds=0.125
+[v2 evaluate] 22/34 group/audio_swap_cross_s44 status=completed logical=3 seconds=0.124
+[v2 evaluate] 23/34 group/audio_swap_same_s42 status=completed logical=3 seconds=0.105
+[v2 evaluate] 24/34 group/audio_swap_same_s43 status=completed logical=3 seconds=0.124
+[v2 evaluate] 25/34 group/audio_swap_same_s44 status=completed logical=3 seconds=0.12
+[v2 evaluate] 26/34 group/visual_swap_cross_s42 status=completed logical=3 seconds=0.126
+[v2 evaluate] 27/34 group/visual_swap_cross_s43 status=completed logical=3 seconds=0.118
+[v2 evaluate] 28/34 group/visual_swap_cross_s44 status=completed logical=3 seconds=0.124
+[v2 evaluate] 29/34 group/visual_swap_same_s42 status=completed logical=3 seconds=0.132
+[v2 evaluate] 30/34 group/visual_swap_same_s44 status=completed logical=3 seconds=0.133
+[v2 evaluate] 31/34 group/visual_swap_same_s43 status=completed logical=3 seconds=0.138
+[v2 evaluate] 32/34 group/audio_shift_1 status=completed logical=3 seconds=0.112
+[v2 evaluate] 33/34 group/audio_shift_2 status=completed logical=3 seconds=0.115
+[v2 evaluate] 34/34 group/audio_shift_3 status=completed logical=3 seconds=0.102
+[v2 summarize] Completed.
+[v2 summarize] new probe training tasks: 0
+[v2 summarize] logical tuning configs: 24
+[v2 summarize] logical evaluation runs: 108
+[v2 summarize] logical total: 132
+[v2 summarize] main table: /home/tahiti/AV-AND/outputs/v2/reports/main_summary.csv

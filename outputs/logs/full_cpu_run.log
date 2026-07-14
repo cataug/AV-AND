@@ -1,0 +1,83 @@
+=== AV-AND CPU PLAN ===
+root: /home/tahiti/AV-AND
+CPU count: 32
+available RAM: 57.0 GiB
+1-minute load average: 2.56
+safe train workers: 2
+safe evaluation workers: 6
+BLAS threads per worker: 1
+training tasks: 6
+tuning configurations: 28
+evaluation: 2 protocols x 18 conditions x 11 methods = 396
+logical total: 430
+execution is foreground and resumable; existing outputs are skipped
+[prepare] Pooling visual features to (N, 10, 512)...
+[prepare] visual 32/4143
+[prepare] visual 512/4143
+[prepare] visual 1024/4143
+[prepare] visual 1536/4143
+[prepare] visual 2048/4143
+[prepare] visual 2560/4143
+[prepare] visual 3072/4143
+[prepare] visual 3584/4143
+[prepare] visual 4096/4143
+[prepare] visual 4143/4143
+[prepare] Copying audio features...
+[prepare] Converting one-hot labels to integer labels...
+[prepare] Cache created in /home/tahiti/AV-AND/data/cache
+[train] 6 probe tasks; workers=2; BLAS threads/worker=1
+[train] done official/audio: status=trained macro_f1=0.4882 seconds=0.44
+[train] done official/visual: status=trained macro_f1=0.6090 seconds=1.665
+[train] done group/audio: status=trained macro_f1=0.4817 seconds=0.22
+[train] done official/concat: status=trained macro_f1=0.6931 seconds=2.231
+[train] done group/visual: status=trained macro_f1=0.5537 seconds=1.206
+[train] done group/concat: status=trained macro_f1=0.6605 seconds=1.454
+/home/tahiti/AV-AND/scripts/03_avand_cpu_pipeline.py:758: RuntimeWarning: Mean of empty slice
+  avg_ulr = float(np.nanmean([
+/home/tahiti/AV-AND/scripts/03_avand_cpu_pipeline.py:788: RuntimeWarning: Mean of empty slice
+  avg_ulr = float(np.nanmean([
+[tune] Completed 28 logical tuning configurations: {'tuned_on': 'official_validation', 'reuse_on_group_split': True, 'temperature_audio': 0.5, 'temperature_visual': 0.5, 'lambda_js': 0.25, 'gate_thresholds': [0.2, 0.2, 0.2], 'full_thresholds': [0.2, 0.2, 0.2], 'logical_tuning_configs': 28}
+[evaluate] 2 protocols x 18 conditions x 11 methods = 396 logical runs
+[evaluate] physical condition tasks=36; workers=6; BLAS threads/worker=1
+[clean] 1/2 official/clean status=completed logical=11 seconds=0.159
+[clean] 2/2 group/clean status=completed logical=11 seconds=0.16
+[evaluate] 1/34 official/audio_remove status=completed logical=11 seconds=0.164
+[evaluate] 2/34 official/visual_remove status=completed logical=11 seconds=0.171
+[evaluate] 3/34 official/audio_swap_cross_s44 status=completed logical=11 seconds=0.172
+[evaluate] 4/34 official/audio_swap_cross_s43 status=completed logical=11 seconds=0.172
+[evaluate] 5/34 official/audio_swap_cross_s42 status=completed logical=11 seconds=0.174
+[evaluate] 6/34 official/audio_swap_same_s42 status=completed logical=11 seconds=0.173
+[evaluate] 7/34 official/audio_swap_same_s43 status=completed logical=11 seconds=0.145
+[evaluate] 8/34 official/visual_swap_cross_s43 status=completed logical=11 seconds=0.15
+[evaluate] 9/34 official/visual_swap_cross_s44 status=completed logical=11 seconds=0.15
+[evaluate] 10/34 official/visual_swap_cross_s42 status=completed logical=11 seconds=0.148
+[evaluate] 11/34 official/visual_swap_same_s42 status=completed logical=11 seconds=0.152
+[evaluate] 12/34 official/audio_swap_same_s44 status=completed logical=11 seconds=0.161
+[evaluate] 13/34 official/visual_swap_same_s43 status=completed logical=11 seconds=0.15
+[evaluate] 14/34 official/audio_shift_1 status=completed logical=11 seconds=0.141
+[evaluate] 15/34 official/visual_swap_same_s44 status=completed logical=11 seconds=0.149
+[evaluate] 16/34 official/audio_shift_3 status=completed logical=11 seconds=0.147
+[evaluate] 17/34 official/audio_shift_2 status=completed logical=11 seconds=0.158
+[evaluate] 18/34 group/audio_remove status=completed logical=11 seconds=0.152
+[evaluate] 19/34 group/visual_remove status=completed logical=11 seconds=0.151
+[evaluate] 20/34 group/audio_swap_cross_s42 status=completed logical=11 seconds=0.156
+[evaluate] 21/34 group/audio_swap_cross_s43 status=completed logical=11 seconds=0.157
+[evaluate] 22/34 group/audio_swap_cross_s44 status=completed logical=11 seconds=0.159
+[evaluate] 23/34 group/audio_swap_same_s42 status=completed logical=11 seconds=0.153
+[evaluate] 24/34 group/audio_swap_same_s43 status=completed logical=11 seconds=0.158
+[evaluate] 25/34 group/audio_swap_same_s44 status=completed logical=11 seconds=0.151
+[evaluate] 26/34 group/visual_swap_cross_s42 status=completed logical=11 seconds=0.153
+[evaluate] 27/34 group/visual_swap_cross_s43 status=completed logical=11 seconds=0.153
+[evaluate] 28/34 group/visual_swap_same_s42 status=completed logical=11 seconds=0.151
+[evaluate] 29/34 group/visual_swap_cross_s44 status=completed logical=11 seconds=0.157
+[evaluate] 30/34 group/visual_swap_same_s43 status=completed logical=11 seconds=0.15
+[evaluate] 31/34 group/visual_swap_same_s44 status=completed logical=11 seconds=0.146
+[evaluate] 32/34 group/audio_shift_1 status=completed logical=11 seconds=0.145
+[evaluate] 33/34 group/audio_shift_2 status=completed logical=11 seconds=0.144
+[evaluate] 34/34 group/audio_shift_3 status=completed logical=11 seconds=0.143
+[summarize] Completed.
+[summarize] probe training tasks: 6
+[summarize] logical evaluation runs: 396
+[summarize] logical tuning configs: 28
+[summarize] logical total: 430
+[summarize] main table: /home/tahiti/AV-AND/outputs/reports/main_summary.csv

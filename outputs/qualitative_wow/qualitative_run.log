@@ -1,0 +1,22 @@
+[infer] clean
+[infer] audio_remove
+[infer] visual_remove
+[infer] audio_swap_cross_s42
+[infer] visual_swap_cross_s42
+[infer] audio_shift_2
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/00_qualitative_storyboard.png
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/00_qualitative_storyboard.pdf
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/01_clean_rescue_cases.png
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/01_clean_rescue_cases.pdf
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/02_cross_modal_conflict_cases.png
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/02_cross_modal_conflict_cases.pdf
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/03_unimodal_leakage_cases.png
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/03_unimodal_leakage_cases.pdf
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/04_temporal_shift_cases.png
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/04_temporal_shift_cases.pdf
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/05_failure_cases.png
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/05_failure_cases.pdf
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/selected_qualitative_cases.csv
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/README.md
+[saved] /home/tahiti/AV-AND/outputs/qualitative_wow/qualitative_summary.json
+[done] qualitative figures: /home/tahiti/AV-AND/outputs/qualitative_wow

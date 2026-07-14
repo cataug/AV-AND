@@ -1,0 +1,18 @@
+=== GROUP-DISJOINT SPLIT CREATED ===
+seed=42
+rows=4143
+unique_video_ids=4097
+official_split_counts={'train': 3339, 'val': 402, 'test': 402}
+group_split_counts={'train': 3339, 'test': 402, 'val': 402}
+official_video_ids_crossing_splits=18
+group_video_ids_crossing_splits=0
+group_count_by_split={'train': 3323, 'val': 372, 'test': 402}
+
+Created:
+/home/tahiti/AV-AND/data/manifests/ave_manifest_group_disjoint.csv
+/home/tahiti/AV-AND/data/manifests/official_cross_split_duplicates.csv
+/home/tahiti/AV-AND/data/manifests/group_split_class_summary.csv
+/home/tahiti/AV-AND/data/manifests/group_train_order.h5
+/home/tahiti/AV-AND/data/manifests/group_val_order.h5
+/home/tahiti/AV-AND/data/manifests/group_test_order.h5
+/home/tahiti/AV-AND/data/manifests/group_split_summary.txt

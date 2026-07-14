@@ -1,0 +1,19 @@
+video_id,official_splits,dataset_indices,classes,group_split
+0qvQIuQoODo,test|train,228|931,"Male speech, man speaking|Female speech, woman speaking",val
+00N83yxKYUI,train|val,232|936,"Male speech, man speaking|Female speech, woman speaking",val
+0NmA9tKpBdw,test|train,339|1057,"Male speech, man speaking|Female speech, woman speaking",val
+7iIBkME4bSM,test|train,680|1214,"Fixed-wing aircraft, airplane|Helicopter",val
+-WOcO4B-Jis,test|train,785|2245,"Race car, auto racing|Motorcycle",train
+-GJvu5hr6w4,train|val,1307|2867,"Violin, fiddle|Banjo",train
+-9_5_2i4igQ,test|train,1368|2397,"Violin, fiddle|Acoustic guitar",val
+-PljzzluWNw,test|train,1374|2944,"Violin, fiddle|Banjo",val
+0f_iTO5t3hU,test|train,1759|2978|4113,Ukulele|Banjo|Mandolin,val
+2qVuxENcRvw,train|val,1776|4137,Ukulele|Mandolin,val
+0j6rg-m7C5g,train|val,2258|3343,Motorcycle|Chainsaw,train
+1n7amzH3-1E,train|val,2875|4042,Banjo|Mandolin,val
+2Fkh-PUx2SA,train|val,2877|4045,Banjo|Mandolin,val
+1u3hR1PNYf4,train|val,2909|4064,Banjo|Mandolin,train
+1cmo1SGxJnc,test|train,2923|4074,Banjo|Mandolin,train
+3s0QRMuXTnE,train|val,2942|4083,Banjo|Mandolin,val
+7PZl6hYrQGo,train|val,2945|4087,Banjo|Mandolin,val
+6OSEf-W1gmc,train|val,3001|4126,Banjo|Mandolin,val

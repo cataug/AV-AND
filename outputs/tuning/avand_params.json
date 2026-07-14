@@ -1,0 +1,18 @@
+{
+  "full_thresholds": [
+    0.2,
+    0.2,
+    0.2
+  ],
+  "gate_thresholds": [
+    0.2,
+    0.2,
+    0.2
+  ],
+  "lambda_js": 0.25,
+  "logical_tuning_configs": 28,
+  "reuse_on_group_split": true,
+  "temperature_audio": 0.5,
+  "temperature_visual": 0.5,
+  "tuned_on": "official_validation"
+}

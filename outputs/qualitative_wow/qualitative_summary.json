@@ -1,0 +1,21 @@
+{
+  "protocol": "group",
+  "n_test_clips": 402,
+  "conditions_recomputed": [
+    "clean",
+    "audio_remove",
+    "visual_remove",
+    "audio_swap_cross_s42",
+    "visual_swap_cross_s42",
+    "audio_shift_2"
+  ],
+  "figures": [
+    "00_qualitative_storyboard",
+    "01_clean_rescue_cases",
+    "02_cross_modal_conflict_cases",
+    "03_unimodal_leakage_cases",
+    "04_temporal_shift_cases",
+    "05_failure_cases"
+  ],
+  "output_directory": "/home/tahiti/AV-AND/outputs/qualitative_wow"
+}

@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    "clean",
+    "audio_remove",
+    "visual_remove",
+    "audio_swap_cross_s42",
+    "audio_swap_cross_s43",
+    "audio_swap_cross_s44",
+    "audio_swap_same_s42",
+    "audio_swap_same_s43",
+    "audio_swap_same_s44",
+    "visual_swap_cross_s42",
+    "visual_swap_cross_s43",
+    "visual_swap_cross_s44",
+    "visual_swap_same_s42",
+    "visual_swap_same_s43",
+    "visual_swap_same_s44",
+    "audio_shift_1",
+    "audio_shift_2",
+    "audio_shift_3"
+  ],
+  "logical_evaluation_runs": 396,
+  "logical_total": 430,
+  "logical_tuning_configs": 28,
+  "methods": [
+    "audio_only",
+    "visual_only",
+    "concat",
+    "average",
+    "max_confidence",
+    "product",
+    "entropy_weighted",
+    "avand_geometric",
+    "avand_js",
+    "avand_gate",
+    "avand_full"
+  ],
+  "physical_condition_tasks": 36,
+  "probe_training_tasks": 6,
+  "protocols": [
+    "official",
+    "group"
+  ]
+}

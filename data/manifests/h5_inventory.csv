@@ -1,0 +1,3 @@
+file,dataset,shape,dtype,chunks,compression
+data/features/audio_feature.h5,avadataset,"[4143, 10, 128]",float64,,
+data/features/visual_feature.h5,avadataset,"[4143, 10, 7, 7, 512]",float64,,

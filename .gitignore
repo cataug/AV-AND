@@ -1,0 +1,48 @@
+/README.md
+
+# Датасеты и внешние репозитории
+/data/features/
+/data/raw/
+/data/videos/
+/data/downloads/
+/external/
+
+# Виртуальные среды
+/.venv/
+/.venv_*/
+/venv/
+
+# Кеши Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Временные файлы загрузок
+*.part
+*.aria2
+*.crdownload
+*.tmp
+
+# Архивы
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Тяжёлые промежуточные кеши
+/outputs/cache/
+/outputs/caches/
+/outputs/intermediate/
+/outputs/tmp/
+/outputs/v2/cache/
+/outputs/v2/caches/
+/outputs/v2/intermediate/
+/outputs/v2/tmp/
+
+# Автоматически исключённые файлы тяжелее 90 MiB
+/data/features/visual_feature.h5
+/data/features/visual_feature.h5.slow_partial

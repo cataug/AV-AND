@@ -1,0 +1,70 @@
+{
+  "base_v1_params": {
+    "full_thresholds": [
+      0.2,
+      0.2,
+      0.2
+    ],
+    "gate_thresholds": [
+      0.2,
+      0.2,
+      0.2
+    ],
+    "lambda_js": 0.25,
+    "logical_tuning_configs": 28,
+    "reuse_on_group_split": true,
+    "temperature_audio": 0.5,
+    "temperature_visual": 0.5,
+    "tuned_on": "official_validation"
+  },
+  "coverage_targets": [
+    0.7,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "f1_tolerance": 0.01,
+  "logical_tuning_configs": 12,
+  "minimum_conflict_rejection_gain": 0.1,
+  "protocol": "official",
+  "protocol_stop_rule_passed": true,
+  "selected": {
+    "avand_v2_full": {
+      "clean_event_macro_f1": 0.7202764453661831,
+      "cross_rejection_gain": 0.3580657069029162,
+      "event_macro_f1_delta": 0.003138963529119576,
+      "observed_event_coverage": 0.8001002004008017,
+      "removal_rejection_gain": 0.5180878552971576,
+      "selection_status": "stop_rule_passed",
+      "stop_rule_passed": true,
+      "target_event_coverage": 0.8,
+      "threshold": 0.017627308145165443,
+      "ungated_event_macro_f1": 0.7171374818370635
+    },
+    "avand_v2_no_agreement": {
+      "clean_event_macro_f1": 0.7210462593077082,
+      "cross_rejection_gain": 0.3377630121816168,
+      "event_macro_f1_delta": 0.003908777470644664,
+      "observed_event_coverage": 0.8001002004008017,
+      "removal_rejection_gain": 0.5012919896640826,
+      "selection_status": "stop_rule_passed",
+      "stop_rule_passed": true,
+      "target_event_coverage": 0.8,
+      "threshold": 0.04987376555800438,
+      "ungated_event_macro_f1": 0.7171374818370635
+    },
+    "avand_v2_no_js": {
+      "clean_event_macro_f1": 0.7155501016140089,
+      "cross_rejection_gain": 0.3011090573012939,
+      "event_macro_f1_delta": 0.0005057421343944712,
+      "observed_event_coverage": 0.800200300450676,
+      "removal_rejection_gain": 0.5092421441774492,
+      "selection_status": "stop_rule_passed",
+      "stop_rule_passed": true,
+      "target_event_coverage": 0.8,
+      "threshold": 0.018132934346795082,
+      "ungated_event_macro_f1": 0.7150443594796144
+    }
+  },
+  "tuning_seed": 42
+}

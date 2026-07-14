@@ -1,0 +1,147 @@
+{
+  "global_stop_rule_passed": true,
+  "logical_tuning_configs": 24,
+  "protocols": {
+    "group": {
+      "base_v1_params": {
+        "full_thresholds": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "gate_thresholds": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "lambda_js": 0.25,
+        "logical_tuning_configs": 28,
+        "reuse_on_group_split": true,
+        "temperature_audio": 0.5,
+        "temperature_visual": 0.5,
+        "tuned_on": "official_validation"
+      },
+      "coverage_targets": [
+        0.7,
+        0.8,
+        0.9,
+        0.95
+      ],
+      "f1_tolerance": 0.01,
+      "logical_tuning_configs": 12,
+      "minimum_conflict_rejection_gain": 0.1,
+      "protocol": "group",
+      "protocol_stop_rule_passed": true,
+      "selected": {
+        "avand_v2_full": {
+          "clean_event_macro_f1": 0.6856328813184029,
+          "cross_rejection_gain": 0.3616523772408418,
+          "event_macro_f1_delta": 0.011089183104486144,
+          "observed_event_coverage": 0.800200300450676,
+          "removal_rejection_gain": 0.5060405300077943,
+          "selection_status": "stop_rule_passed",
+          "stop_rule_passed": true,
+          "target_event_coverage": 0.8,
+          "threshold": 0.017380330711603165,
+          "ungated_event_macro_f1": 0.6745436982139168
+        },
+        "avand_v2_no_agreement": {
+          "clean_event_macro_f1": 0.6672645552873734,
+          "cross_rejection_gain": 0.5064302416212002,
+          "event_macro_f1_delta": -0.007279142926543414,
+          "observed_event_coverage": 0.700300450676014,
+          "removal_rejection_gain": 0.6145752143413873,
+          "selection_status": "stop_rule_passed",
+          "stop_rule_passed": true,
+          "target_event_coverage": 0.7,
+          "threshold": 0.053263138979673386,
+          "ungated_event_macro_f1": 0.6745436982139168
+        },
+        "avand_v2_no_js": {
+          "clean_event_macro_f1": 0.6859695189361165,
+          "cross_rejection_gain": 0.3033904910366329,
+          "event_macro_f1_delta": 0.011555473177597864,
+          "observed_event_coverage": 0.8002503128911139,
+          "removal_rejection_gain": 0.495323460639127,
+          "selection_status": "stop_rule_passed",
+          "stop_rule_passed": true,
+          "target_event_coverage": 0.8,
+          "threshold": 0.01779170148074627,
+          "ungated_event_macro_f1": 0.6744140457585186
+        }
+      },
+      "tuning_seed": 42
+    },
+    "official": {
+      "base_v1_params": {
+        "full_thresholds": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "gate_thresholds": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "lambda_js": 0.25,
+        "logical_tuning_configs": 28,
+        "reuse_on_group_split": true,
+        "temperature_audio": 0.5,
+        "temperature_visual": 0.5,
+        "tuned_on": "official_validation"
+      },
+      "coverage_targets": [
+        0.7,
+        0.8,
+        0.9,
+        0.95
+      ],
+      "f1_tolerance": 0.01,
+      "logical_tuning_configs": 12,
+      "minimum_conflict_rejection_gain": 0.1,
+      "protocol": "official",
+      "protocol_stop_rule_passed": true,
+      "selected": {
+        "avand_v2_full": {
+          "clean_event_macro_f1": 0.7202764453661831,
+          "cross_rejection_gain": 0.3580657069029162,
+          "event_macro_f1_delta": 0.003138963529119576,
+          "observed_event_coverage": 0.8001002004008017,
+          "removal_rejection_gain": 0.5180878552971576,
+          "selection_status": "stop_rule_passed",
+          "stop_rule_passed": true,
+          "target_event_coverage": 0.8,
+          "threshold": 0.017627308145165443,
+          "ungated_event_macro_f1": 0.7171374818370635
+        },
+        "avand_v2_no_agreement": {
+          "clean_event_macro_f1": 0.7210462593077082,
+          "cross_rejection_gain": 0.3377630121816168,
+          "event_macro_f1_delta": 0.003908777470644664,
+          "observed_event_coverage": 0.8001002004008017,
+          "removal_rejection_gain": 0.5012919896640826,
+          "selection_status": "stop_rule_passed",
+          "stop_rule_passed": true,
+          "target_event_coverage": 0.8,
+          "threshold": 0.04987376555800438,
+          "ungated_event_macro_f1": 0.7171374818370635
+        },
+        "avand_v2_no_js": {
+          "clean_event_macro_f1": 0.7155501016140089,
+          "cross_rejection_gain": 0.3011090573012939,
+          "event_macro_f1_delta": 0.0005057421343944712,
+          "observed_event_coverage": 0.800200300450676,
+          "removal_rejection_gain": 0.5092421441774492,
+          "selection_status": "stop_rule_passed",
+          "stop_rule_passed": true,
+          "target_event_coverage": 0.8,
+          "threshold": 0.018132934346795082,
+          "ungated_event_macro_f1": 0.7150443594796144
+        }
+      },
+      "tuning_seed": 42
+    }
+  },
+  "rule": "At least one v2 variant per protocol must preserve validation event macro-F1 within 0.01 and improve cross-conflict rejection by at least 0.10."
+}

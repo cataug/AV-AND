@@ -1,0 +1,21 @@
+story,rank,protocol,local_test_index,dataset_index,video_id,class_name,condition,score,donor_dataset_index,donor_video_id,donor_class_name
+clean_rescue,1,group,399,4096,0VlA12PFjyA,Mandolin,clean,5.0,,,
+clean_rescue,2,group,282,2876,0l4rszJ8M9E,Banjo,clean,3.0,,,
+clean_rescue,3,group,295,3091,8u3IVrtMy-A,Goat,clean,3.0,,,
+clean_rescue,4,group,153,1624,1L8VgRiLyIc,Ukulele,clean,2.0,,,
+conflict,1,group,379,3925,052IeR23SLY,Accordion,audio_swap_cross_s42,12.5,1128,FNKoY0cROHY,Helicopter
+conflict,2,group,127,1351,-rdzFTStoNw,"Violin, fiddle",audio_swap_cross_s42,12.5,3236,0G1iUzT11qw,Bus
+conflict,3,group,200,2070,-hKF_JXNseU,Truck,visual_swap_cross_s42,12.5,1509,2KIy7kcFs60,Flute
+conflict,4,group,263,2679,KZUIx94Gsps,Clock,visual_swap_cross_s42,12.5,3876,1Thqsodw3zI,Accordion
+leakage,1,group,346,3619,2MOf0CdgxKE,Toilet flush,audio_remove,10.0,,,
+leakage,2,group,86,971,-7DYigCiqUk,"Female speech, woman speaking",audio_remove,10.0,,,
+leakage,3,group,51,540,JBjsk5ha-Y4,"Fixed-wing aircraft, airplane",visual_remove,9.0,,,
+leakage,4,group,101,1128,FNKoY0cROHY,Helicopter,visual_remove,8.0,,,
+shift,1,group,399,4096,0VlA12PFjyA,Mandolin,audio_shift_2,3.0,,,
+shift,2,group,174,1809,-g-eZBsr_3s,Frying (food),audio_shift_2,2.0,,,
+shift,3,group,382,3970,1UmPZEeakuQ,Accordion,audio_shift_2,2.0,,,
+shift,4,group,153,1624,1L8VgRiLyIc,Ukulele,audio_shift_2,1.75,,,
+failure,1,group,142,1509,2KIy7kcFs60,Flute,clean,11.5,,,
+failure,2,group,166,1760,1JhuwQD0Jsw,Ukulele,clean,10.5,,,
+failure,3,group,61,693,EtwTPin7I1Q,"Fixed-wing aircraft, airplane",clean,10.0,,,
+failure,4,group,196,2031,-3oUmjZ4b9o,Truck,clean,8.0,,,

@@ -1,0 +1,3 @@
+protocol,status,logical_configs,stop_rule_passed,seconds
+group,completed,12,True,0.597
+official,completed,12,True,0.605
